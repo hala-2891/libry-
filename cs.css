@@ -1,0 +1,91 @@
+.header {
+    background-color: #f5ebe0;
+    padding: 10px;
+    text-align: left; /* إبقاء الهيدر محاذياً لليسار */
+    border-bottom: 2px solid #d3bfa2;
+    margin-right: 1px;
+    direction: rtl; /* تغيير اتجاه النص داخل الهيدر */
+}
+
+
+.icon-name {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+    direction: rtl; /* تغيير اتجاه النص داخل هذه العناصر */
+}
+
+.icon {
+    width: 20px;
+    height: 20px;
+    margin-left: 8px;
+    margin-right: 0;
+}
+
+h2 {
+    font-size: 18px;
+    color: #5d4037;
+    text-align: center; /* محاذاة العنوان في المنتصف */
+    margin-bottom: 10px;
+    direction: rtl;
+}
+
+form {
+    max-width: 350px;
+    margin: auto;
+    background: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    direction: rtl;
+}
+
+label {
+    font-size: 12px;
+    color: #5d4037;
+    display: block;
+    margin-bottom: 4px;
+    direction: rtl;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 12px;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+    direction: rtl;
+}
+
+textarea {
+    height: 50px;
+    resize: none;
+}
+
+button {
+    font-size: 14px;
+    padding: 6px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: #a58e87;
+    color: white;
+    display: block;
+    width: 100%;
+    direction: rtl;
+}
+
+button:hover {
+    background-color: #4a322b;
+}
+
+#preview {
+    width: 130px;
+    height: 180px;
+    border: 1px solid #ccc;
+    display: block;
+    margin: auto;
+    margin-top: 8px;
+}

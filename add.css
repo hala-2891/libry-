@@ -1,0 +1,125 @@
+.header {
+    background-color: #f5ebe0;
+    padding: 20px;
+    text-align: left;
+    border-bottom: 2px solid #d3bfa2;
+    margin-right: 1px;
+}
+
+.icon-name {
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.title {
+    font-size: 24px;
+    color: #5d4037;
+    margin: 0;
+    border: none;
+    background-color: #f5ebe0;
+}
+
+.book-container {
+    display: flex;
+    flex-direction: row-reverse; /* هذه ما زالت دون تغيير */
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 40px;
+    gap: 50px;
+    min-height: 100vh;
+    direction: rtl; /* تم إضافة الاتجاه العربي هنا */
+}
+
+.book-info {
+    flex-grow: 1;
+}
+
+.book-cover img {
+    width: 150px;
+}
+
+.book-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    direction: rtl; /* تم إضافة الاتجاه العربي هنا */
+}
+
+.book-table td {
+    padding: 10px;
+    vertical-align: top;
+}
+
+.book-table th {
+    text-align: right; /* محاذاة العناوين لليمين */
+    padding: 10px;
+    font-size: 18px;
+    color: #5d4037;
+}
+
+.book-table input,
+.book-table select,
+.book-table textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.book-table textarea {
+    height: 80px;
+    resize: none;
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 15px;
+    margin-top: auto;
+}
+
+.edit-button,
+.cancel-button {
+    font-size: 18px;
+    padding: 10px 30px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.edit-button {
+    background-color: #a58e87;
+    color: white;
+}
+
+.cancel-button {
+    background-color: #d9534f;
+    color: white;
+}
+
+.edit-button:hover {
+    background-color: #4a322b;
+}
+
+.cancel-button:hover {
+    background-color: #c9302c;
+}
+
+select {
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+    border-radius: 4px;
+    border: 1px solid #464444;
+    background-color: white;
+    height: 35px;
+    box-sizing: border-box;
+}
